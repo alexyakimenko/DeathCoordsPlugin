@@ -1,4 +1,4 @@
 name: DeathCoords
-version: '1.0-SNAPSHOT'
+version: '1.0'
 main: me.alyekx.deathCoords.DeathCoords
 api-version: '1.21'
