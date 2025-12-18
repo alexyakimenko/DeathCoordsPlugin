@@ -8,9 +8,12 @@ public final class DeathCoords extends JavaPlugin {
     @Override
     public void onEnable() {
         // Plugin startup logic
+        saveDefaultConfig();
 
         // Events
-        this.getServer().getPluginManager().registerEvents(new PlayerDeath(), this);
+        if(getConfig().getBoolean("death_coords.show")) {
+            this.getServer().getPluginManager().registerEvents(new PlayerDeath(getConfig()), this);
+        }
     }
 
     @Override

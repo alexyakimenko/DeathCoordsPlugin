@@ -1,0 +1,9 @@
+death_coords:
+  show: true
+  format:
+    message: "[%d, %d, %d]"
+    clipboard: "%d %d %d"
+
+messages:
+  hover: "Click to copy"
+  location: "Death location: "
